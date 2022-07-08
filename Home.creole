@@ -84,7 +84,7 @@ Specifies the minimum confidence level for optical character recognition. If the
 ![image](https://user-images.githubusercontent.com/72961684/177928283-3195b942-f0a2-45ef-94d0-51acd85aafb3.png)
 *preview of the current video stream*
 
-Note that the video stream is the same videos stream as selected from the first page 
+Note that the video stream is the same videos stream as selected from the [load frame page]((#1-load-frame). If you would like to select a different video stream, please return to the load frame page using the navigation drop down menu and select a different stream. 
 
 ##### OCR Output
 ![image](https://user-images.githubusercontent.com/72961684/177928142-5c1035fe-24dc-4f08-b78c-0592f1725de4.png)
