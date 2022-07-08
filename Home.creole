@@ -7,7 +7,7 @@
 
 ## **Basic OCR Work-Flow**
 ![image](https://user-images.githubusercontent.com/72961684/177920801-ee56cbc2-3484-414e-b9db-145eceb1184f.png)
-<br />2
+
 Use the navigation drop down menu to navigate between the various sections of the app. The app currently consists of three sections: 
 1. [Load frame](#1-load-frame) 
 2. [Crop](#2-crop)
@@ -88,8 +88,6 @@ Note that the video stream is the same videos stream as selected from the [load 
 
 ##### OCR Output
 ![image](https://user-images.githubusercontent.com/72961684/177928142-5c1035fe-24dc-4f08-b78c-0592f1725de4.png)
-
-
 
  
 #### 
