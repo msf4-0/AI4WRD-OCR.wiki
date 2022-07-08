@@ -82,24 +82,45 @@ Specifies the minimum confidence level for optical character recognition. If the
 #### Video Preview and Optical Character Recognition Output
 ##### Video Preview 
 ![image](https://user-images.githubusercontent.com/72961684/177928283-3195b942-f0a2-45ef-94d0-51acd85aafb3.png)
-*preview of the current video stream*
 
-Note that the video stream is the same videos stream as selected from the [load frame page]((#1-load-frame). If you would like to select a different video stream, please return to the load frame page using the navigation drop down menu and select a different stream. 
+Preview of the current video stream
+
+Note that the video stream is the same stream selected in previous[load frame page](#1-load-frame). If you would like to select a different video stream, please return to the load frame page using the navigation drop down menu and select a different stream. 
 
 ##### OCR Output
 ![image](https://user-images.githubusercontent.com/72961684/177928142-5c1035fe-24dc-4f08-b78c-0592f1725de4.png)
 
- 
-#### 
-
-#### 
+Optical Character Recognition output for each crop will be displayed at the bottom of the screen. 
 
 ## **Saving and Loading Configurations**
 ![image](https://user-images.githubusercontent.com/72961684/177925757-af2a6124-243f-40b3-8a69-125f0065096c.png)
 
+Configurations of screenshots and associated crops may be saved and later reused using the save and reload functionality. Simply specify the output directory and filename and click "save screen and crop configuration". To reload the screenshot and crops, simply input the path to a previous save-file and click "load screen and crop configuration".
+
+Configurations do not contain video stream information, just the screenshots and associated crops, the stream must be specified in the [load frame page](#1-load-frame), accessible from the navigation drop down menu at the top of the page. 
+
+*Warning the save and load functionality makes use of the python pickle module, which allows arbitrary code to be run. Please only load configuration files that you trust. More information about the security of the pickle module is available [here](https://docs.python.org/3/library/pickle.html).*
 
 ## **Output to CSV and MQTT**
 
+The software provides functionality to output detected characters to CSV and MQTT. 
+
 ### **CSV Output**
+![image](https://user-images.githubusercontent.com/72961684/177930356-0bc43c36-1acb-4cf8-9938-6bfe66fad229.png)
+
+There are two modes for csv output. "Save previous to csv" saves all detected text since starting the OCR Livestream to a csv file. "Save continuous to csv" first creates a csv file and then continuously appends detected characters to the csv file. The CSV file will contain the timestamps as well as the detected characters. 
+
+To use merely input the path and filename that you would like to save the csv file too and click on one of the buttons. 
 
 ### **MQTT Output**
+![image](https://user-images.githubusercontent.com/72961684/177931026-6be43dc5-7b7e-41c3-93e7-c1ed69f3ba20.png)
+
+The software also provides functionality to output detected characters through the MQTT protocol. Just specify the broker, port and topic. Click publish to MQTT server and then the software will start publishing the output of the Optical Character Recognition. 
+
+Note, if there are multiple crops, each crop will be output to a different topic as follows: 
+
+\<user-specific-topic\>\<crop-number\>
+<br/>
+
+For instance, if there are 2 crops and the topic specified is ai4wrdOutput, the text from crop 1 will be published to ai4wrdOutput1 and the text from crop 2 will be published to ai4wrOutput2
+
