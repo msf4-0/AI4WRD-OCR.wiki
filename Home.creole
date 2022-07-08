@@ -60,6 +60,39 @@ Once you are satisfied with the crop, click the crop button and the crop will be
 You can additionally specify if you would like to see the crop preview in real time, the color of cropping box, and the zoom level of the crops.
 
 ### 3. OCR Livestream
+![liveStream](https://user-images.githubusercontent.com/72961684/177926830-c0897b98-a05c-4a6c-bb86-24dd6bf66e61.png)
+*Optical Character Recognition Livestream Screen*
+
+Click on the Done Crop check box to initialize the models. 
+
+*Note: If this is your first time running the program, it might take some time as the software will need to download the required models. Please ensure that your internet connection is stable. Check the terminal output if it does not respond after a significant amount of time, if it still does not respond you might need to restart the program.*
+
+
+#### Select Optical Character Recognition Library 
+![image](https://user-images.githubusercontent.com/72961684/177927355-ed714fef-129f-4e4d-9c03-7611aee9152f.png)
+
+Drop down menu to select the optical character recognition library to be used. Currently there are two libraries available: Tesseract and Easy-Ocr. We recommend tesseract for printed characters on screens and easy-ocr for streams from video cameras. 
+
+#### OCR Confidence Level Cut off
+![image](https://user-images.githubusercontent.com/72961684/177927855-1b671f0b-0705-412f-81de-e7c80a28bac5.png)
+
+Specifies the minimum confidence level for optical character recognition. If the confidence level drops bellow the specified level the text will not be displayed. 
+
+
+#### Video Preview and Optical Character Recognition Output
+##### Video Preview 
+![image](https://user-images.githubusercontent.com/72961684/177928283-3195b942-f0a2-45ef-94d0-51acd85aafb3.png)
+*preview of the current video stream*
+
+Note that the video stream is the same videos stream as selected from the first page 
+
+##### OCR Output
+![image](https://user-images.githubusercontent.com/72961684/177928142-5c1035fe-24dc-4f08-b78c-0592f1725de4.png)
+
+
+
+ 
+#### 
 
 #### 
 
