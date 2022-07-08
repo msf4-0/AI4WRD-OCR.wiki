@@ -17,6 +17,8 @@ The main workflow consists of the following:
 
 Choosing video stream -> capturing screenshots of specific screens -> cropping specific sections of each of the screens -> starting optical character recognition 
 
+The software makes use of the SIFT and FLANN algorithm to match crops to specific screens from a video stream. More details [below](#3-ocr-livestream)
+
 ### 1. Load Frame
 ![captureScreen1](https://user-images.githubusercontent.com/72961684/177920292-e7f2d1c4-bcbd-42fb-bf68-0eb8eeeb0836.png)
 *Load Frame Screen*
@@ -63,7 +65,7 @@ You can additionally specify if you would like to see the crop preview in real t
 ![liveStream](https://user-images.githubusercontent.com/72961684/177926830-c0897b98-a05c-4a6c-bb86-24dd6bf66e61.png)
 *Optical Character Recognition Livestream Screen*
 
-Click on the Done Crop check box to initialize the models. 
+Click on the Done Crop check box to initialize the models. One the model is initialized, optical character recognition will begin. The application extracts features from the videos stream using the [Scale Invariant Feature Transform](https://docs.opencv.org/4.x/da/df5/tutorial_py_sift_intro.html) algorithm and matches the video stream with associated crops using the [FLANN algorithm](https://docs.opencv.org/3.4/d5/d6f/tutorial_feature_flann_matcher.html#theory). 
 
 *Note: If this is your first time running the program, it might take some time as the software will need to download the required models. Please ensure that your internet connection is stable. Check the terminal output if it does not respond after a significant amount of time, if it still does not respond you might need to restart the program.*
 
