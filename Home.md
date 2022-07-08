@@ -1,5 +1,9 @@
 # AI4WRD-OCR WIKI
 
+AI4WRD was first developed as a non-invasive data extraction method for window based applications, mainly for software that does not support data extraction through apis, or output to a generally usable format such as json or csv. The software extracts data using optical character recognition on video streams, working with both video capture cards, virtual cameras and video cameras. Given that such software might have multiple screens and multiple sections of texts to be cropped, the software makes use of the SIFT and FLANN algorithm to match crops to specific frame from a video stream. More details [below](#3-ocr-livestream).
+
+This guide will first detail a standard workflow, then dive into a few of the additional features of the software.
+
 ## **AI4WRD-OCR Features**
 - [Basic OCR Work Flow](#basic-ocr-work-flow)
 - [Saving and Loading Configurations](#saving-and-loading-configurations)
@@ -15,9 +19,9 @@ Use the navigation drop down menu to navigate between the various sections of th
 
 The main workflow consists of the following: 
 
-Choosing video stream -> capturing screenshots of specific screens -> cropping specific sections of each of the screens -> starting optical character recognition 
+Choosing video stream -> capturing screenshots of specific screens -> cropping specific sections of each of the screens -> starting optical character recognition
 
-The software makes use of the SIFT and FLANN algorithm to match crops to specific screens from a video stream. More details [below](#3-ocr-livestream)
+The rest of the section will guide you through this workflow in detail:
 
 ### 1. Load Frame
 ![captureScreen1](https://user-images.githubusercontent.com/72961684/177920292-e7f2d1c4-bcbd-42fb-bf68-0eb8eeeb0836.png)
@@ -124,5 +128,5 @@ Note, if there are multiple crops, each crop will be output to a different topic
 \<user-specific-topic\>\<crop-number\>
 <br/>
 
-For instance, if there are 2 crops and the topic specified is ai4wrdOutput, the text from crop 1 will be published to ai4wrdOutput1 and the text from crop 2 will be published to ai4wrOutput2
+For instance, if there are 2 crops and the topic specified is ai4wrdOutput, the text from crop 1 will be published to ai4wrdOutput1 and the text from crop 2 will be published to ai4wrOutput2.
 
