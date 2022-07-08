@@ -27,24 +27,45 @@ Choosing video stream -> capturing screenshots of specific screens -> cropping s
 Use the drop down menu to select additional languages to detect. Currently English is the default language, with the option to simultaneously detect either traditional or simplified Chinese too.   
 
 #### Select and preview Video Stream
-![image](https://user-images.githubusercontent.com/72961684/177920521-59cef6f7-35e1-4130-9507-99a79446b1e0.png)
+![image](https://user-images.githubusercontent.com/72961684/177924587-8bd24c72-02c0-43c5-97b1-e9f1d53abbc9.png)
 
 Use the drop down menu to select the video stream that you want to perform Optical Character Recognition on, then click the run widget to preview the video stream.
 
 #### Capture screenshots
 ![image](https://user-images.githubusercontent.com/72961684/177923480-ecce7563-7beb-4fb4-b9aa-dabf2dcc22f1.png)
 
-Capture the necessary screenshots of the various screens that you would like to perform optical character recognition on. Later on, you would get to define crops for each of the screens and the software would automatically detect and crop the relevant video stream to perform optical character recognition.  
+Capture the necessary screenshots of the various screens that you would like to perform optical character recognition on. Later on, you would get to define crops for each of the screens and the software would automatically detect and crop the relevant video stream to perform optical character recognition. 
 
-The screenshots captured will be listed bellow. 
+Screenshots are captured using the Capture screenshot button. The screenshots captured will be displayed bellow the button.  
 
 ### 2. Crop
+![cropScreen1](https://user-images.githubusercontent.com/72961684/177924658-5a39af1b-8bf9-47c8-b85d-e7992a30f29b.png)
+*Crop Screen*
+
+#### Select Screenshot to Crop
+![image](https://user-images.githubusercontent.com/72961684/177925831-db2b2526-4807-4465-ac42-790215da7738.png)
+
+Drop down menu to select the screenshot to crop. Crops will be automatically saved and associated with the specified screenshots internally. 
+
+#### Cropping
+![image](https://user-images.githubusercontent.com/72961684/177926138-4d5de4e3-e621-468c-b6de-2b062ff9cafc.png)
+
+Drag the box to specify sections of the screen to crop. Later the application will perform Optical Character Recognition on the specified crops. A screen below will preview the selected crop. 
+
+Once you are satisfied with the crop, click the crop button and the crop will be saved listed below. You can proceed to perform crops as you like.
+
+#### Additional Configurations 
+![image](https://user-images.githubusercontent.com/72961684/177926622-f1000513-2fbd-40ad-8ce4-593621f22be8.png)
+
+You can additionally specify if you would like to see the crop preview in real time, the color of cropping box, and the zoom level of the crops.
 
 ### 3. OCR Livestream
 
 #### 
 
 ## **Saving and Loading Configurations**
+![image](https://user-images.githubusercontent.com/72961684/177925757-af2a6124-243f-40b3-8a69-125f0065096c.png)
+
 
 ## **Output to CSV and MQTT**
 
