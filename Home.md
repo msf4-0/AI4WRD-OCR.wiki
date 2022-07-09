@@ -1,6 +1,6 @@
 # AI4WRD-OCR WIKI
 
-AI4WRD was first developed as a non-invasive data extraction method for window based applications, mainly for software that does not support data extraction through apis, or output to a generally usable format such as json or csv. The software extracts data using optical character recognition on video streams, working with both video capture cards, virtual cameras and video cameras. Given that such software might have multiple screens and multiple sections of texts to be cropped, the software makes use of the SIFT and FLANN algorithm to match crops to specific frame from a video stream. More details [below](#3-ocr-livestream).
+AI4WRD was first developed as a non-invasive data extraction method for window based applications, mainly for software that does not support data output either through APIs to a generally usable format such as JSON or CSV. AI4WRD extracts data using optical character recognition on video streams, working with both video capture cards, virtual cameras and video cameras. Given that such software might have multiple screens and multiple sections of texts to be cropped, AI4WRD makes use of the SIFT and FLANN algorithm to match crops to specific frame from a video stream. More details [below](#3-ocr-livestream).
 
 This guide will first detail a standard workflow, then dive into a few of the additional features of the software.
 
@@ -58,7 +58,7 @@ Drop down menu to select the screenshot to crop. Crops will be automatically sav
 
 Drag the box to specify sections of the screen to crop. Later the application will perform Optical Character Recognition on the specified crops. A screen below will preview the selected crop. 
 
-Once you are satisfied with the crop, click the crop button and the crop will be saved listed below. You can proceed to perform crops as you like.
+Once you are satisfied with the crop, click the crop button and the crop will be saved listed below. You can proceed to perform as many crops as you like.
 
 #### Additional Configurations 
 ![image](https://user-images.githubusercontent.com/72961684/177926622-f1000513-2fbd-40ad-8ce4-593621f22be8.png)
@@ -91,7 +91,7 @@ Specifies the minimum confidence level for optical character recognition. If the
 
 Preview of the current video stream
 
-Note that the video stream is the same stream selected in previous[load frame page](#1-load-frame). If you would like to select a different video stream, please return to the load frame page using the navigation drop down menu and select a different stream. 
+Note that the video stream is the same stream selected in the [load frame page](#1-load-frame). If you would like to select a different video stream, please return to the load frame page using the navigation drop down menu and select a different stream. 
 
 ##### OCR Output
 ![image](https://user-images.githubusercontent.com/72961684/177928142-5c1035fe-24dc-4f08-b78c-0592f1725de4.png)
@@ -101,7 +101,7 @@ Optical Character Recognition output for each crop will be displayed at the bott
 ## **Saving and Loading Configurations**
 ![image](https://user-images.githubusercontent.com/72961684/177925757-af2a6124-243f-40b3-8a69-125f0065096c.png)
 
-Configurations of screenshots and associated crops may be saved and later reused using the save and reload functionality. Simply specify the output directory and filename and click "save screen and crop configuration". To reload the screenshot and crops, simply input the path to a previous save-file and click "load screen and crop configuration".
+Configurations of screenshots and associated crops may be saved and later reused using the save and reload functionality. You can access the functionality on the [Crop page](#2-crop). Simply specify the output directory and filename and click "save screen and crop configuration". To reload the screenshot and crops, simply input the path to a previous save-file and click "load screen and crop configuration".
 
 Configurations do not contain video stream information, just the screenshots and associated crops, the stream must be specified in the [load frame page](#1-load-frame), accessible from the navigation drop down menu at the top of the page. 
 
@@ -109,7 +109,7 @@ Configurations do not contain video stream information, just the screenshots and
 
 ## **Output to CSV and MQTT**
 
-The software provides functionality to output detected characters to CSV and MQTT. 
+The software provides functionality to output detected characters to CSV and MQTT. You can access the functionality on the [OCR-Livestream page](#3-ocr-livestream).
 
 ### **CSV Output**
 ![image](https://user-images.githubusercontent.com/72961684/177930356-0bc43c36-1acb-4cf8-9938-6bfe66fad229.png)
